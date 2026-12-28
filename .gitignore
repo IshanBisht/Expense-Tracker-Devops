@@ -1,0 +1,14 @@
+# Environment variables
+.env
+
+# Virtual environment
+.venv/
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# Practice and temporary files
+practise.py
+python_application.py
+tempCodeRunnerFile.*
